@@ -19,18 +19,6 @@ CI/CD runs syntax check and check mode on every PR.
 
 ## Project Layout
 
-```text
-.
-├── local.yml                     # Main playbook
-├── hosts                         # Inventory (localhost only)
-├── ansible.cfg                   # Ansible configuration
-├── group_vars/local.yml          # Variables for local host group
-├── collections/requirements.yml  # Galaxy collection dependencies
-└── roles/
-    ├── base/                     # Shell configuration
-    └── homebrew/                 # Homebrew package management
-```
-
 • Playbook code lives in `roles/*/tasks/main.yml`
 • Variables defined in `roles/*/defaults/main.yml` and
   `group_vars/local.yml`
